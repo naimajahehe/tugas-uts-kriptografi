@@ -159,19 +159,9 @@ Melakukan autentikasi pengguna
 2. **Login**: Password input → SHA-256 → Bandingkan dengan hash tersimpan
 3. **Verifikasi**: Jika hash cocok → Login berhasil
 
-## 📂 Struktur File
 
-```
-tugas-uts-kriptografi/
-├── server.js              # Backend server Express
-├── package.json           # Dependencies dan scripts
-├── public/
-│   └── index.html         # Frontend UI
-├── .gitignore            # Git ignore file
-└── README.md             # Dokumentasi ini
-```
 
-## 🧪 Testing
+## Testing
 
 ### Menggunakan Postman/Thunder Client
 1. Buka aplikasi REST client
@@ -184,28 +174,17 @@ tugas-uts-kriptografi/
 2. Gunakan form di UI untuk register dan login
 3. Lihat preview hash di interface
 
-## 📝 Catatan
+## Catatan
 
 - Database menyimpan data **in-memory** (data hilang saat server restart)
 - Untuk production, gunakan database yang sebenarnya (MongoDB, PostgreSQL, etc.)
 - SHA-256 hanya untuk demonstrasi; untuk production gunakan bcrypt atau argon2
 - Selalu gunakan HTTPS untuk transmisi password
 
-## 👨‍💼 Author
+## Biodata
 
-- **Nama**: [Nama Anda]
-- **NIM**: [NIM Anda]
+- **Nama**: Muhammad Naim
+- **NIM**: 105841108124
 - **Mata Kuliah**: Kriptografi
 - **Tugas**: UTS (Ujian Tengah Semester)
 
-## 📄 License
-
-ISC
-
-## 🤝 Kontribusi
-
-Silakan fork repository ini dan buat pull request untuk kontribusi.
-
----
-
-**Dibuat dengan ❤️ untuk Tugas UTS Kriptografi**
